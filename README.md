@@ -18,6 +18,8 @@
 **Herramientas y Gestión**
 ![Git](https://shields.io)
 ![Jira](https://shields.io)
+![Trello](https://shields.io)
+![ClickUp](https://shields.io)
 
 ---
 
