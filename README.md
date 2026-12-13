@@ -7,20 +7,19 @@
 ###  Stack Tecnológico
 
 **Lenguajes y Frameworks**
-![Java]
-![Spring Boot]
-![Hibernate]
+![Java](https://shields.io)
+![Spring Boot](https://shields.io)
+![Hibernate](https://shields.io)
 
 **Bases de Datos**
-![MySQL]
-![MongoDB]
+![MySQL](https://shields.io)
+![MongoDB](https://shields.io)
 
 **Herramientas y Gestión**
-![Git]
-![Jira]
-![Trello]
-![ClickUp]
-
+![Git](https://shields.io)
+![Jira](https://shields.io)
+![Trello](https://shields.io)
+![ClickUp](https://shields.io)
 ---
 
 ###  Lo que hago y en qué me enfoco
@@ -47,6 +46,6 @@
 ---
 
 ###  Contacto
-[![LinkedIn]](https://www.linkedin.com/in/joana-gamarra-758b99227/)
-[![Email]](mailto:joanagamarra0926@gmail.com)
+[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/joana-gamarra-758b99227/)
+[![Email](https://shields.io)](mailto:joanagamarra0926@gmail.com)
 
