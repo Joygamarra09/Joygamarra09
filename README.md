@@ -7,19 +7,19 @@
 ###  Stack Tecnológico
 
 **Lenguajes y Frameworks**
-![Java]( + https://shields.io + Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white + )
-![Spring Boot](+ https://shields.io + Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white + )
-![Hibernate](+ https://shields.io + Hibernate-59666C?style=for-the-badge&logo=hibernate&logoColor=white + )
+![Java]
+![Spring Boot]
+![Hibernate]
 
 **Bases de Datos**
-![MySQL](https://shields.io)
-![MongoDB](https://shields.io)
+![MySQL]
+![MongoDB]
 
 **Herramientas y Gestión**
-![Git](https://shields.io)
-![Jira](https://shields.io)
-![Trello](https://shields.io)
-![ClickUp](https://shields.io)
+![Git]
+![Jira]
+![Trello]
+![ClickUp]
 
 ---
 
@@ -47,6 +47,6 @@
 ---
 
 ###  Contacto
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/joana-gamarra-758b99227/)
-[![Email](https://shields.io)](mailto:joanagamarra0926@gmail.com)
+[![LinkedIn]](https://www.linkedin.com/in/joana-gamarra-758b99227/)
+[![Email]](mailto:joanagamarra0926@gmail.com)
 
