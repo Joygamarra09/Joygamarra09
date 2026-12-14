@@ -30,6 +30,6 @@
 ---
 
 ###  Contacto
-* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/joana-gamarra-758b99227/)
+* **LinkedIn:** (https://www.linkedin.com/in/joana-gamarra-758b99227/)
 * **Email:** joanagamarra0926@gmail.com
 
