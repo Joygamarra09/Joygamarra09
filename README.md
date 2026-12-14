@@ -1,25 +1,14 @@
 # ¡Hola! Soy Joana 
 
-**Desarrolladora Backend** enfocado en la construcción de APIs escalables, seguras y mantenibles con **Java y Spring Boot**. Me apasiona diseñar arquitecturas limpias, optimizar consultas a bases de datos y trabajar bajo metodologías ágiles.
+**Desarrolladora Backend** enfocada en la construcción de APIs escalables, seguras y mantenibles con **Java y Spring Boot**. Me apasiona diseñar arquitecturas limpias, optimizar consultas a bases de datos y trabajar bajo metodologías ágiles.
 
 ---
 
 ###  Stack Tecnológico
 
-**Lenguajes y Frameworks**
-![Java](https://shields.io)
-![Spring Boot](https://shields.io)
-![Hibernate](https://shields.io)
-
-**Bases de Datos**
-![MySQL](https://shields.io)
-![MongoDB](https://shields.io)
-
-**Herramientas y Gestión**
-![Git](https://shields.io)
-![Jira](https://shields.io)
-![Trello](https://shields.io)
-![ClickUp](https://shields.io)
+* **Lenguajes y Frameworks:** Java • Spring Boot • Spring Data JPA • Hibernate
+* **Bases de Datos:** MySQL • MongoDB
+* **Herramientas y Gestión Ágil:** Git • Jira • Trello • ClickUp
 ---
 
 ###  Lo que hago y en qué me enfoco
@@ -40,12 +29,7 @@
 
 ---
 
-###  Estadísticas en GitHub
-![Estadísticas de GitHub](https://vercel.app)
-
----
-
 ###  Contacto
-[![LinkedIn](https://shields.io)](https://www.linkedin.com/in/joana-gamarra-758b99227/)
-[![Email](https://shields.io)](mailto:joanagamarra0926@gmail.com)
+* **LinkedIn:** [https://linkedin.com](https://www.linkedin.com/in/joana-gamarra-758b99227/)
+* **Email:** joanagamarra0926@gmail.com
 
